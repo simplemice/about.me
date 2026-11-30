@@ -1,5 +1,20 @@
+# about.nightdestiny.com
 User-agent: *
-Disallow: 
-Crawl-delay: 5
-Disallow: /cgi-bin/
+Allow: /
+Disallow: /forms/
+
+# AI search and assistant crawlers: allowed (GEO)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /forms/
+
 Sitemap: https://about.nightdestiny.com/sitemap.xml
